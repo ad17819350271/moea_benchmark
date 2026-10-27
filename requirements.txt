@@ -1,0 +1,8 @@
+# MOEA Benchmark —— 依赖
+# 实测环境：Python 3.13.1 (Windows x64)
+pymoo==0.6.2
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+matplotlib==3.11.2
+joblib==1.6.0

@@ -1,0 +1,7 @@
+moea_benchmark/
+├── algorithms/
+│   └── my_moea.py          # 封装你自己的算法（接入 pymoo 接口）
+├── step1_run_experiments.py # 多核并行跑 31 次独立实验，落盘原始解集与收敛历史
+├── step2_metrics_and_latex.py # 归一化算 IGD/HV、Wilcoxon 检验、一键生成 LaTeX 表格
+├── step3_plot_figures.py    # 自动提取第 16 名（中位数）画前沿图、平行坐标图与收敛曲线
+└── results/             ——    # 自动生成的目录：存放 .npy 解集文件、LaTeX 源码与 PDF 矢量图
