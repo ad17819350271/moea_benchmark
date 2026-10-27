@@ -35,6 +35,20 @@ python step2_metrics_and_latex.py
 python step3_plot_figures.py
 ```
 
+## 一键提交推送
+
+`tools/quick_push.py` 把「add → commit → push」合成一步，提交信息不填时自动生成（按新增/修改/删除分类列出文件）。无改动时直接退出，不会产生空提交。
+
+```bash
+python tools/quick_push.py                  # 自动生成信息，提交并推送
+python tools/quick_push.py 修复预算校验      # 用指定信息
+python tools/quick_push.py --no-push        # 只提交，不推送
+python tools/quick_push.py --status         # 只看有哪些改动
+python tools/quick_push.py --dry-run        # 预览将执行的操作
+```
+
+已在 PyCharm 中注册为外部工具：右键项目 → **External Tools** → **一键提交推送**。快捷键可在 Settings → Keymap → External Tools 里自行绑定。
+
 ## 目录结构
 
 ```
@@ -44,6 +58,7 @@ moea_benchmark/
 │   ├── mssa.py               # 多目标麻雀搜索算法
 │   ├── moalo.py              # 多目标蚁狮优化算法
 │   └── archive.py            # 外部存档（非支配解维护）
+├── tools/quick_push.py       # 一键提交推送脚本
 ├── step1_run_experiments.py  # 并行实验 + 数据落盘
 ├── step2_metrics_and_latex.py# IGD/HV + Wilcoxon 检验 + LaTeX 表格
 ├── step3_plot_figures.py     # 前沿图 / 平行坐标图 / 收敛曲线
